@@ -189,7 +189,72 @@
       "tools": [],
       "experience": [],
       "education": [],
-      "projects": [],
+      "projects": [
+        {
+          "title": "مانی بی · Kiddo Money",
+          "role": "توسعه فرانت‌اند",
+          "desc": "اپ بازی‌محور آموزش سواد مالی به کودکان؛ درس‌های کوتاه، پنل والدین و کیف پول درون‌برنامه.",
+          "cover": "KIDDO",
+          "tags": ["Web App", "React"],
+          "url": "https://arabasal606-pixel.github.io/asal-portfolio/sites/kiddo-money/"
+        },
+        {
+          "title": "نکسوس · Nexus Shop",
+          "role": "توسعه فرانت‌اند",
+          "desc": "فروشگاه تخصصی لپ‌تاپ و کامپیوتر با صفحه محصول، سبد خرید و طراحی تیره.",
+          "cover": "NEXUS",
+          "tags": ["E-commerce"],
+          "url": "https://arabasal606-pixel.github.io/asal-portfolio/sites/nexus-shop/"
+        },
+        {
+          "title": "لومیرا · Lumeira Studio",
+          "role": "توسعه فرانت‌اند",
+          "desc": "لندینگ لوکس استودیو زیبایی با گالری، پکیج عضویت، فرم رزرو و انیمیشن GSAP.",
+          "cover": "LUMEIRA",
+          "tags": ["Landing", "GSAP"],
+          "url": "https://arabasal606-pixel.github.io/asal-portfolio/sites/lumiera/"
+        },
+        {
+          "title": "نودا بیوتی · Nudea Beauty",
+          "role": "توسعه فرانت‌اند",
+          "desc": "فروشگاه آرایشی هفت‌صفحه‌ای با سبد خرید، تایمر تخفیف و پنل مدیریت.",
+          "cover": "Nudea",
+          "tags": ["E-commerce", "Admin Panel"],
+          "url": "https://arabasal606-pixel.github.io/asal-portfolio/sites/rokad-emy/"
+        },
+        {
+          "title": "GSAP Showcase",
+          "role": "توسعه فرانت‌اند",
+          "desc": "کتابخانه تعاملی ۵۳ مدل انیمیشن GSAP با دموی زنده، جستجو و فیلتر؛ کاملاً آفلاین.",
+          "cover": "GSAP",
+          "tags": ["Frontend", "Animation"],
+          "url": "https://arabasal606-pixel.github.io/asal-portfolio/sites/gsap-showcase/"
+        },
+        {
+          "title": "خُردو · Khordo",
+          "role": "توسعه فرانت‌اند",
+          "desc": "سایت میراث فرهنگی بافت کهن مشهد با نقشه محله‌ها و معرفی بناهای قاجاری.",
+          "cover": "KHORDO",
+          "tags": ["Next.js", "SQLite"],
+          "url": "https://arabasal606-pixel.github.io/asal-portfolio/sites/khordo/"
+        },
+        {
+          "title": "تارگت · Target",
+          "role": "توسعه فرانت‌اند",
+          "desc": "وب‌اپ پس‌انداز برای نسل Z با هدف‌گذاری، امتیاز XP و کارکرد آفلاین.",
+          "cover": "TARGET",
+          "tags": ["PWA"],
+          "url": "https://arabasal606-pixel.github.io/asal-portfolio/sites/target-app/"
+        },
+        {
+          "title": "محله‌یار · Mahalleh Yar",
+          "role": "توسعه فرانت‌اند",
+          "desc": "سامانه ثبت و پیگیری مشکلات محله میان شهروند، شورای محله و شهرداری.",
+          "cover": "MAHALLEH",
+          "tags": ["Web App"],
+          "url": "https://site-e63382b806714205b2ad6f846fc99bfc.freebuff.page"
+        }
+      ],
       "certificates": [],
       "links": [
         {
@@ -219,7 +284,64 @@
       "tools": [],
       "experience": [],
       "education": [],
-      "projects": [],
+      "projects": [
+        {
+          "title": "Porskad",
+          "role": "توسعه",
+          "desc": "پلتفرم نظرسنجی، فرم و آزمون تعاملی با منطق شرطی و داشبورد تحلیل زنده.",
+          "cover": "PORSKAD",
+          "tags": ["React", "Supabase"],
+          "url": "https://porskad.vercel.app"
+        },
+        {
+          "title": "FlowDeck PM",
+          "role": "توسعه",
+          "desc": "پلتفرم مدیریت پروژه و مهندسی با بک‌لاگ زنده، پیگیری اسپرینت و شاخص‌ها.",
+          "cover": "FLOWDECK",
+          "tags": ["Next.js", "TypeScript"],
+          "url": "https://flowdeck-pm.vercel.app"
+        },
+        {
+          "title": "Rokad Platform",
+          "role": "توسعه",
+          "desc": "سامانه ERP و LMS چندمستأجری برای نمره‌دهی، برنامه‌ریزی و حضور و غیاب مدارس.",
+          "cover": "ROKAD",
+          "tags": ["React", "REST API"],
+          "url": "https://platform.rokadschool.ir"
+        },
+        {
+          "title": "Rokad College",
+          "role": "توسعه",
+          "desc": "آکادمی دوره‌های تخصصی و پورتال دانشجو با ویدیوهای تعاملی و پیگیری پیشرفت.",
+          "cover": "COLLEGE",
+          "tags": ["Next.js"],
+          "url": "https://artin-amiri.vercel.app/projects/rokad-college"
+        },
+        {
+          "title": "Rokad Web",
+          "role": "توسعه",
+          "desc": "لندینگ شرکتی و معرفی برند روکاد با پیاده‌سازی دقیق طراحی فیگما.",
+          "cover": "ROKAD WEB",
+          "tags": ["React", "Vite"],
+          "url": "https://artin-amiri.vercel.app/projects/rokad-web"
+        },
+        {
+          "title": "Site Analytics",
+          "role": "توسعه",
+          "desc": "داشبورد تحلیل ترافیک و رویداد با رهگیری سفارشی تبدیل.",
+          "cover": "ANALYTICS",
+          "tags": ["Next.js", "TypeScript"],
+          "url": "https://artin-amiri.vercel.app/projects/site-analytics"
+        },
+        {
+          "title": "Interactive Portfolio",
+          "role": "توسعه",
+          "desc": "پورتفولیوی تیره با تعامل‌های نرم و تایپوگرافی تمیز.",
+          "cover": "PORTFOLIO",
+          "tags": ["React", "Vite"],
+          "url": "https://web-portfolio-bax4.vercel.app"
+        }
+      ],
       "certificates": [],
       "links": [
         {
