@@ -1,0 +1,511 @@
+{
+  "brand": {
+    "name": "Velnix Digital Solution",
+    "tagline": "Beyond Ideas. Into Digital Reality.",
+    "claim": "We Design. We Develop. We Deliver.",
+    "website": "https://velnixdigitall.ir",
+    "email": "Velnixdigitall@gmail.com",
+    "instagram": "https://instagram.com/Velnixdigitall",
+    "instagramHandle": "@Velnixdigitall",
+    "copyright": "© 2026 Velnix Digital Solution. All Rights Reserved."
+  },
+  "members": [
+    {
+      "id": "atefeh-arab",
+      "nameFa": "عاطفه عرب",
+      "nameEn": "Atefeh Arab",
+      "roleFa": "مدیر توسعه کسب‌وکار",
+      "roleEn": "Chief Business Development Officer (CBDO)",
+      "category": "management",
+      "categoryFa": "مدیریت",
+      "photo": "assets/images/team/atefeh-arab.jpg",
+      "summary": "مدیر توسعه کسب‌وکار و از اعضای اصلی شکل‌گیری ولنیکس؛ دانشجوی مهندسی کامپیوتر و فعال در طراحی محصول، UI/UX و توسعه فرانت‌اند با هوش مصنوعی.",
+      "lead": "عاطفه عرب، مدیر توسعه کسب‌وکار ولنیکس، دانشجوی مهندسی کامپیوتر و از اعضای اصلی شکل‌گیری و توسعه Velnix Digital Solution است.",
+      "about": [
+        "عاطفه عرب، مدیر توسعه کسب‌وکار ولنیکس، دانشجوی مهندسی کامپیوتر و از اعضای اصلی شکل‌گیری و توسعه Velnix Digital Solution است.",
+        "او مسئول هدایت مسیر توسعه کسب‌وکار، مدیریت کلان فعالیت‌های تیم، شناسایی فرصت‌های همکاری، ارتباط با مشتریان و شرکای تجاری و پیشبرد اهداف توسعه‌ای ولنیکس است.",
+        "علاقه اصلی او در حوزه فناوری، طراحی و توسعه محصولات دیجیتال، توسعه وب و استفاده از ابزارهای هوش مصنوعی برای بهبود فرایندهای طراحی و برنامه‌نویسی است.",
+        "او تلاش می‌کند با ایجاد ارتباط میان ایده، طراحی، فناوری و نیاز بازار، مسیر تبدیل ایده‌های دیجیتال به محصولات قابل اجرا را هدایت کند."
+      ],
+      "expertise": [
+        "Business Development",
+        "Team Management",
+        "Strategic Planning",
+        "Web Development",
+        "Product Development",
+        "Client Relations",
+        "AI-Assisted Development",
+        "Digital Solutions"
+      ],
+      "skills": [
+        { "name": "HTML", "level": "پیشرفته", "dots": 3 },
+        { "name": "CSS", "level": "پیشرفته", "dots": 3 },
+        { "name": "JavaScript", "level": "متوسط", "dots": 2 },
+        { "name": "React", "level": "مقدماتی", "dots": 1 },
+        { "name": "AI Tools", "level": "پیشرفته", "dots": 3 }
+      ],
+      "tools": ["Figma", "VS Code", "Git & GitHub", "Tailwind CSS", "Vite", "AI Coding Agents"],
+      "experience": [
+        {
+          "role": "هم‌بنیان‌گذار، مدیر تیم و مدیر توسعه کسب‌وکار",
+          "org": "Velnix Digital Solution",
+          "period": "",
+          "points": [
+            "مدیریت و راهبری تیم چندتخصصی ولنیکس، برنامه‌ریزی و تقسیم وظایف بین اعضا",
+            "مدیریت پروژه‌ها از مرحله نیازسنجی تا توسعه و تحویل محصول",
+            "مدیریت محصول و تحلیل نیازمندی‌های کاربران و مشتریان",
+            "توسعه فرانت‌اند با استفاده از ابزارها و ایجنت‌های هوش مصنوعی"
+          ]
+        },
+        {
+          "role": "دستیار مدیر",
+          "org": "استارتاپ فعال در حوزه بلاکچین",
+          "period": "یک سال سابقه فعالیت",
+          "points": [
+            "همکاری مستقیم با مدیر مجموعه در امور اجرایی و مدیریتی",
+            "پیگیری وظایف و هماهنگی بین اعضا و بخش‌های مختلف",
+            "مستندسازی و سازمان‌دهی اطلاعات و امور اجرایی"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "degree": "کارشناسی مهندسی کامپیوتر",
+          "place": "دانشگاه آزاد اسلامی",
+          "note": "در حال تحصیل"
+        }
+      ],
+      "projects": [
+        {
+          "title": "Velnix — سامانه رزرو آنلاین خدمات زیبایی",
+          "role": "تحلیل محصول · طراحی تجربه کاربری · توسعه",
+          "desc": "پلتفرم نوبت‌دهی آنلاین برای ناخن‌کاران با قابلیت توسعه برای سایر فعالان حوزه زیبایی؛ شامل پنل ارائه‌دهندگان، مدیریت نوبت‌ها و پنل مدیریت.",
+          "cover": "VELNIX",
+          "tags": ["UI/UX", "Software"]
+        },
+        {
+          "title": "قدم‌به‌قدم | Qadam Be Qadam",
+          "role": "ایده‌پردازی · تحلیل · مدیریت محصول",
+          "desc": "پلتفرم آموزشی مبتنی بر هوش مصنوعی برای ساخت و انتشار وب‌سایت توسط افراد مبتدی، بدون نیاز به دانش برنامه‌نویسی.",
+          "cover": "QADAM",
+          "tags": ["Software"]
+        }
+      ],
+      "certificates": [],
+      "links": [
+        { "label": "GitHub", "en": "github.com/atefeharabb", "url": "https://github.com/atefeharabb" },
+        { "label": "وب‌سایت رسمی", "en": "velnixdigitall.ir", "url": "https://velnixdigitall.ir" }
+      ],
+      "email": "atefeharabmfa@gmail.com",
+      "resume": { "url": "assets/documents/atefeh-arab-resume.pdf", "label": "رزومه PDF" },
+      "videos": []
+    },
+    {
+      "id": "marziyeh-zarei",
+      "nameFa": "مرضیه زارعی",
+      "nameEn": "Marziyeh Zarei",
+      "roleFa": "مدیر ارشد توسعه محصول",
+      "roleEn": "Chief Product Development Officer (CPDO)",
+      "category": "management",
+      "categoryFa": "مدیریت",
+      "photo": "assets/images/team/marziyeh-zarei.jpg",
+      "summary": "مدیر ارشد توسعه محصول ولنیکس؛ توسعه‌دهنده وب با کمک هوش مصنوعی و دانشجوی مهندسی کامپیوتر.",
+      "lead": "مرضیه زارعی، مدیر ارشد توسعه محصول ولنیکس و توسعه‌دهنده وب با کمک هوش مصنوعی است.",
+      "about": [
+        "مرضیه زارعی دانشجوی مهندسی کامپیوتر و توسعه‌دهنده وب با کمک هوش مصنوعی است.",
+        "او در توسعه رابط کاربری از HTML، CSS و Tailwind CSS استفاده می‌کند و با Vite، طراحی واکنش‌گرا و ابزارهای هوش مصنوعی در فرایند برنامه‌نویسی کار کرده است.",
+        "او مدیر رشد و توسعه محصولات تیم ولنیکس است."
+      ],
+      "expertise": [
+        "Product Development",
+        "Frontend Development",
+        "Responsive Design",
+        "AI-Assisted Development",
+        "Prompt Engineering"
+      ],
+      "skills": [
+        { "name": "HTML", "level": "پیشرفته", "dots": 3 },
+        { "name": "CSS", "level": "پیشرفته", "dots": 3 },
+        { "name": "JavaScript", "level": "متوسط", "dots": 2 },
+        { "name": "React", "level": "مقدماتی", "dots": 1 }
+      ],
+      "tools": ["Tailwind CSS", "Vite", "Git & GitHub", "Figma", "VS Code", "AI Coding Agents"],
+      "experience": [
+        {
+          "role": "مدیر رشد و توسعه محصولات",
+          "org": "Velnix Digital Solution",
+          "period": "",
+          "points": [
+            "مدیریت رشد و توسعه محصولات ولنیکس",
+            "همکاری در توسعه وب‌سایت و محصولات دیجیتال تیم"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "degree": "کارشناسی مهندسی کامپیوتر",
+          "place": "دانشگاه آزاد اسلامی",
+          "note": "در حال تحصیل"
+        }
+      ],
+      "projects": [
+        {
+          "title": "Velnix — سامانه رزرو آنلاین خدمات زیبایی",
+          "role": "توسعه فرانت‌اند · مشارکت در توسعه محصول",
+          "desc": "پلتفرم نوبت‌دهی آنلاین برای ناخن‌کاران با قابلیت توسعه برای سایر فعالان حوزه زیبایی.",
+          "cover": "VELNIX",
+          "tags": ["UI/UX", "Software"]
+        },
+        {
+          "title": "قدم‌به‌قدم | Qadam Be Qadam",
+          "role": "مشارکت در توسعه محصول",
+          "desc": "پلتفرم آموزشی مبتنی بر هوش مصنوعی برای ساخت و انتشار وب‌سایت توسط افراد مبتدی.",
+          "cover": "QADAM",
+          "tags": ["Software"]
+        }
+      ],
+      "certificates": [],
+      "links": [
+        { "label": "GitHub", "en": "github.com/marziezarei1", "url": "https://github.com/marziezarei1" }
+      ],
+      "email": "marzieh.zarei@gmail.com",
+      "resume": { "url": "assets/documents/marziyeh-zarei-resume.pdf", "label": "رزومه PDF" },
+      "videos": []
+    },
+    {
+      "id": "asal-arab",
+      "nameFa": "عسل عرب",
+      "nameEn": "Asal Arab",
+      "roleFa": "توسعه‌دهنده فرانت‌اند",
+      "roleEn": "Frontend Developer",
+      "category": "development",
+      "categoryFa": "توسعه",
+      "photo": "",
+      "summary": "توسعه‌دهنده فرانت‌اند تیم ولنیکس.",
+      "lead": "توسعه‌دهنده فرانت‌اند تیم ولنیکس.",
+      "about": [],
+      "expertise": [],
+      "skills": [],
+      "tools": [],
+      "experience": [],
+      "education": [],
+      "projects": [],
+      "certificates": [],
+      "links": [
+        {
+          "label": "نمونه‌کار شخصی",
+          "en": "asal-portfolio",
+          "url": "https://arabasal606-pixel.github.io/asal-portfolio/#/"
+        }
+      ],
+      "email": "",
+      "resume": null,
+      "videos": []
+    },
+    {
+      "id": "artin-amiri",
+      "nameFa": "آرتین امیری",
+      "nameEn": "Artin Amiri",
+      "roleFa": "توسعه‌دهنده فرانت‌اند",
+      "roleEn": "Frontend Developer",
+      "category": "development",
+      "categoryFa": "توسعه",
+      "photo": "",
+      "summary": "توسعه‌دهنده فرانت‌اند تیم ولنیکس.",
+      "lead": "توسعه‌دهنده فرانت‌اند تیم ولنیکس.",
+      "about": [],
+      "expertise": [],
+      "skills": [],
+      "tools": [],
+      "experience": [],
+      "education": [],
+      "projects": [],
+      "certificates": [],
+      "links": [
+        {
+          "label": "نمونه‌کار شخصی",
+          "en": "artin-amiri.vercel.app",
+          "url": "https://artin-amiri.vercel.app"
+        }
+      ],
+      "email": "",
+      "resume": null,
+      "videos": []
+    },
+    {
+      "id": "asal-bostanban",
+      "nameFa": "عسل بوستانبان",
+      "nameEn": "Asal Bostanban",
+      "roleFa": "طراح محصول (UI/UX)",
+      "roleEn": "UI/UX Product Designer",
+      "category": "design",
+      "categoryFa": "طراحی",
+      "photo": "",
+      "summary": "طراح چندرسانه‌ای و هویت بصری؛ از برندینگ و صفحه‌آرایی تا محتوای شبکه‌های اجتماعی و طراحی رابط کاربری.",
+      "lead": "طراح محصول و هویت بصری تیم ولنیکس؛ دانشجوی مهندسی برق دانشگاه کاشان.",
+      "about": [
+        "طراح چندرسانه‌ای با تسلط بر تولید محتوای بصری؛ از طراحی هویت و برندینگ، لوگو و اقلام اداری تا صفحه‌آرایی نشریات، محتوای شبکه‌های اجتماعی و طراحی رابط کاربری.",
+        "دانشجوی مهندسی برق دانشگاه کاشان با رویکرد ساختاریافته به طراحی و استفاده از ابزارهای هوش مصنوعی در فرایند تولید محتوای بصری."
+      ],
+      "expertise": [
+        "Brand Identity",
+        "Print & Editorial",
+        "Social Media & Video",
+        "UI/UX Concept",
+        "Visual Content"
+      ],
+      "skills": [],
+      "tools": [
+        "Adobe Illustrator",
+        "Adobe Photoshop",
+        "Adobe InDesign",
+        "Figma",
+        "Canva Pro",
+        "Premiere Pro",
+        "CapCut",
+        "Midjourney",
+        "Runway"
+      ],
+      "experience": [
+        {
+          "role": "طراحی هویت بصری و اقلام چاپی",
+          "org": "شرکت لنت پارس",
+          "period": "",
+          "points": ["طراحی لوگو، کارت ویزیت، گواهینامه و پکیجینگ شرکت"]
+        },
+        {
+          "role": "طراحی و مدیریت بصری وب‌سایت",
+          "org": "کانون رسانه دانشگاه کاشان",
+          "period": "",
+          "points": ["طراحی و مدیریت بصری وب‌سایت کانون با وردپرس"]
+        },
+        {
+          "role": "طراحی و صفحه‌آرایی نشریه",
+          "org": "دانشگاه کاشان",
+          "period": "",
+          "points": ["طراحی و صفحه‌آرایی نشریه دانشگاه در Figma و InDesign"]
+        },
+        {
+          "role": "هویت بصری و پوستر رویداد",
+          "org": "انجمن علمی مهندسی برق دانشگاه کاشان",
+          "period": "",
+          "points": ["طراحی پوسترهای رویداد و هویت بصری انجمن"]
+        },
+        {
+          "role": "طراحی لوگو و متریال تبلیغاتی",
+          "org": "آنلاین‌خودرو | onlinekhadro.ir",
+          "period": "",
+          "points": ["طراحی لوگو، پوستر و محتوای تبلیغاتی مجموعه"]
+        },
+        {
+          "role": "هویت بصری آنلاین‌شاپ",
+          "org": "آرازینو — آلایب لرستان",
+          "period": "",
+          "points": ["طراحی لوگو، پکیجینگ و کارت ویزیت آنلاین‌شاپ"]
+        },
+        {
+          "role": "تولید محتوای ویدیویی",
+          "org": "پروژه‌های شبکه‌های اجتماعی",
+          "period": "",
+          "points": ["تولید محتوای ریلز و اینستاگرام و ساخت لایوگوش اختصاصی محتوای لایوگوش"]
+        }
+      ],
+      "education": [
+        {
+          "degree": "کارشناسی مهندسی برق",
+          "place": "دانشگاه کاشان",
+          "note": "در حال تحصیل"
+        }
+      ],
+      "projects": [],
+      "gallery": [
+        { "src": "assets/images/work/uiux-dashboard.jpg", "caption": "مفاهیم رابط کاربری — داشبورد و اپلیکیشن" },
+        { "src": "assets/images/work/uiux-concepts.jpg", "caption": "مفاهیم UI/UX — فروشگاه، سفر و SaaS" },
+        { "src": "assets/images/work/lent-pars.jpg", "caption": "هویت بصری و اقلام چاپی — لنت پارس" },
+        { "src": "assets/images/work/online-khadro.jpg", "caption": "کمپین شبکه‌های اجتماعی — آنلاین‌خودرو" },
+        { "src": "assets/images/work/electrical-association.jpg", "caption": "پوستر رویداد — انجمن علمی مهندسی برق کاشان" },
+        { "src": "assets/images/work/kashan-journal.jpg", "caption": "صفحه‌آرایی نشریه — دانشگاه کاشان" },
+        { "src": "assets/images/work/posters-collection.jpg", "caption": "مجموعه پوستر — پروژه‌های منتخب" }
+      ],
+      "certificates": [],
+      "links": [
+        { "label": "تلگرام", "en": "t.me/Asal_b18", "url": "https://t.me/Asal_b18" }
+      ],
+      "email": "Asalboostanbanw@gmail.com",
+      "resume": {
+        "url": "assets/documents/asal-bostanban-portfolio.pdf",
+        "label": "PDF نمونه‌کارها"
+      },
+      "videos": []
+    },
+    {
+      "id": "matin-ramazani",
+      "nameFa": "متین رمضانی",
+      "nameEn": "Matin Ramazani",
+      "roleFa": "کارشناس تولید محتوا",
+      "roleEn": "Content Specialist",
+      "category": "content",
+      "categoryFa": "محتوا",
+      "photo": "assets/images/team/matin-ramazani.jpg",
+      "summary": "طراح گرافیک، عکاس و تدوینگر ویدیو؛ فعال در تولید محتوای بصری، پروژه‌های تبلیغاتی و محتوای شبکه‌های اجتماعی.",
+      "lead": "طراح گرافیک، عکاس و تدوینگر ویدیو در تیم ولنیکس.",
+      "about": [
+        "طراح گرافیک، عکاس و تدوینگر ویدیو، فعال در تولید محتوای بصری، طراحی گرافیک، پروژه‌های تبلیغاتی و محتوای شبکه‌های اجتماعی.",
+        "نمونه‌کارهای او شامل طراحی پوستر، محتوای بصری تبلیغاتی و ویدیوهای منتخب است."
+      ],
+      "expertise": [
+        "Graphic Design",
+        "Photography",
+        "Video Editing",
+        "Advertising Content",
+        "Social Media Content"
+      ],
+      "skills": [],
+      "tools": ["Adobe Photoshop", "Adobe Illustrator", "Adobe Premiere Pro", "Adobe InDesign"],
+      "experience": [
+        {
+          "role": "تولید محتوای بصری و ویدیویی",
+          "org": "پروژه‌های تبلیغاتی و شبکه‌های اجتماعی",
+          "period": "",
+          "points": [
+            "طراحی گرافیک و پوستر",
+            "عکاسی و تولید محتوای بصری",
+            "تدوین ویدیو و محتوای شبکه‌های اجتماعی"
+          ]
+        }
+      ],
+      "education": [],
+      "projects": [],
+      "gallery": [
+        { "src": "assets/images/work/matin-posters.jpg", "caption": "مجموعه پوستر — طراحی گرافیک" }
+      ],
+      "certificates": [],
+      "links": [],
+      "email": "",
+      "resume": {
+        "url": "assets/documents/matin-ramazani-portfolio.pdf",
+        "label": "PDF نمونه‌کارها"
+      },
+      "videos": [
+        { "src": "assets/videos/matin-video-1.mp4", "label": "ویدیوی نمونه‌کار ۱" },
+        { "src": "assets/videos/matin-video-2.mp4", "label": "ویدیوی نمونه‌کار ۲" },
+        { "src": "assets/videos/matin-video-3.mp4", "label": "ویدیوی نمونه‌کار ۳" },
+        { "src": "assets/videos/matin-video-4.mp4", "label": "ویدیوی نمونه‌کار ۴" }
+      ]
+    },
+    {
+      "id": "anahita-firouzi",
+      "nameFa": "آناهیتا حسن‌زاده فیروزی",
+      "nameEn": "Anahita Hassanzadeh Firouzi",
+      "roleFa": "تحلیلگر محصول و نیازمندی‌ها",
+      "roleEn": "Product & Requirements Analyst",
+      "category": "analysis",
+      "categoryFa": "تحلیل",
+      "photo": "assets/images/team/anahita-firouzi.jpg",
+      "summary": "دانشجوی مهندسی کامپیوتر و فعال در طراحی وب، شبکه و زیرساخت؛ با تجربه اجرای پروژه‌های وب.",
+      "lead": "دانشجوی مهندسی کامپیوتر و طراح وب در تیم ولنیکس.",
+      "about": [
+        "دانشجوی مهندسی کامپیوتر با علاقه به طراحی وب و فناوری‌های مختلف.",
+        "در حوزه‌های طراحی وب، شبکه و زیرساخت و امنیت فعالیت کرده و تجربه اجرای پروژه‌های وب دارد."
+      ],
+      "expertise": [
+        "Web Design",
+        "Web Development",
+        "Networking",
+        "Linux Administration",
+        "Cybersecurity"
+      ],
+      "skills": [],
+      "tools": [
+        "HTML",
+        "CSS",
+        "PHP",
+        "MySQL",
+        "Git & GitHub",
+        "Linux",
+        "Networking (CCNA · MikroTik)",
+        "Windows Server",
+        "Microsoft Azure",
+        "Kali Linux",
+        "Microsoft Office"
+      ],
+      "experience": [],
+      "education": [
+        {
+          "degree": "کارشناسی مهندسی کامپیوتر",
+          "place": "دانشگاه آزاد اسلامی",
+          "note": "ترم پنجم"
+        }
+      ],
+      "projects": [
+        {
+          "title": "Zouchan",
+          "role": "طراحی و توسعه وب‌سایت",
+          "desc": "وب‌سایت Zouchan — طراحی و پیاده‌سازی صفحات وب.",
+          "cover": "ZOUCHAN",
+          "link": "https://anahitafiroozi.github.io/zouchan/",
+          "tags": ["Websites"]
+        },
+        {
+          "title": "Hesami Skincare",
+          "role": "طراحی و توسعه وب‌سایت",
+          "desc": "وب‌سایت Hesami Skincare — طراحی و پیاده‌سازی صفحات وب.",
+          "cover": "HESAMI",
+          "link": "https://anahitafiroozi.github.io/hesami-skincare/",
+          "tags": ["Websites"]
+        },
+        {
+          "title": "Velnix",
+          "role": "وب‌سایت رسمی برند",
+          "desc": "وب‌سایت رسمی Velnix Digital Solution.",
+          "cover": "VELNIX",
+          "link": "https://velnixdigitall.ir",
+          "tags": ["Websites"]
+        }
+      ],
+      "certificates": [
+        "Microsoft Certified: Azure Administrator Associate",
+        "Linux Administrator — LPIC-1",
+        "Cisco Certified Network Associate (CCNA)",
+        "Penetration Testing with Kali Linux — PWK"
+      ],
+      "links": [
+        { "label": "GitHub", "en": "github.com/anahitafiroozi", "url": "https://github.com/anahitafiroozi" }
+      ],
+      "email": "firoozianahita@gmail.com",
+      "resume": {
+        "url": "assets/documents/anahita-firouzi-resume.pdf",
+        "label": "رزومه PDF"
+      },
+      "languages": [
+        { "name": "فارسی", "level": "زبان مادری" },
+        { "name": "انگلیسی", "level": "Upper-Intermediate · IELTS" }
+      ],
+      "videos": []
+    },
+    {
+      "id": "ashkan-taherzadeh",
+      "nameFa": "اشکان طاهرزاده",
+      "nameEn": "Ashkan Taherzadeh",
+      "roleFa": "مدیر روابط عمومی",
+      "roleEn": "Public Relations Manager",
+      "category": "pr",
+      "categoryFa": "روابط عمومی",
+      "photo": "",
+      "summary": "مدیر روابط عمومی تیم ولنیکس.",
+      "lead": "مدیر روابط عمومی تیم ولنیکس.",
+      "about": [],
+      "expertise": [],
+      "skills": [],
+      "tools": [],
+      "experience": [],
+      "education": [],
+      "projects": [],
+      "certificates": [],
+      "links": [],
+      "email": "",
+      "resume": null,
+      "videos": []
+    }
+  ]
+}
