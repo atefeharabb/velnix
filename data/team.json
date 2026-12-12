@@ -180,7 +180,7 @@
       "roleEn": "Frontend Developer",
       "category": "development",
       "categoryFa": "توسعه",
-      "photo": "",
+      "photo": "assets/images/team/asal-arab.jpg",
       "summary": "توسعه‌دهنده فرانت‌اند تیم ولنیکس.",
       "lead": "توسعه‌دهنده فرانت‌اند تیم ولنیکس.",
       "about": [],
@@ -264,7 +264,7 @@
         }
       ],
       "email": "",
-      "resume": null,
+      "resume": { "url": "assets/documents/asal-arab-resume.pdf", "label": "رزومه PDF" },
       "videos": []
     },
     {
@@ -275,7 +275,7 @@
       "roleEn": "Frontend Developer",
       "category": "development",
       "categoryFa": "توسعه",
-      "photo": "",
+      "photo": "assets/images/team/artin-amiri.jpg",
       "summary": "توسعه‌دهنده فرانت‌اند تیم ولنیکس.",
       "lead": "توسعه‌دهنده فرانت‌اند تیم ولنیکس.",
       "about": [],
