@@ -561,11 +561,11 @@
       ],
       "projects": [
         {
-          "title": "Zouchan",
+          "title": "Zouchan — صنایع مس ذوچن",
           "role": "طراحی و توسعه وب‌سایت",
-          "desc": "وب‌سایت Zouchan — طراحی و پیاده‌سازی صفحات وب.",
+          "desc": "وب‌سایت رسمی صنایع مس ذوچن در مشهد؛ معرفی محصولات و آلیاژهای مس با دسترسی سه‌زبانه.",
           "cover": "ZOUCHAN",
-          "link": "https://anahitafiroozi.github.io/zouchan/",
+          "link": "https://zouchan.com",
           "tags": ["Websites"]
         },
         {
